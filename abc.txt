@@ -1,4 +1,4 @@
-a = 'GFG'  
-b = "GeeksForGeeks"  
-print(a)
-print(b)
+hii every one
+how are you
+whats your fav. color
+
